@@ -122,6 +122,7 @@ public class PlayerScript : MonoBehaviour
             isGameOver = true;
             gameOver.GetComponent<TMP_Text>().text = "victory";
             gameOver.SetActive(true);
+            Time.timeScale = 0;
         }
 
         if (collision.tag == "Border")
